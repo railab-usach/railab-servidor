@@ -28,7 +28,7 @@ tags: [adr, github, seguridad, proceso]
 | Etiquetas | `mision`, `prueba`, `componente` (los tres niveles), `reto`, `bloqueado`, `decision` en todos los repos | Filtrar tareas por nivel |
 
 ## Lo que queda abierto
-- **Dueños:** hoy son `CarryMankeke` y `railab-usach-admin` (la cuenta compartida). Falta invitar a Vicente como dueño con su cuenta personal, y después decidir si la cuenta compartida se mantiene solo como respaldo.
+- **Dueños:** hoy son `camilo-soto-villegas` (antes `CarryMankeke`) y `railab-usach-admin` (la cuenta compartida). Falta invitar a Vicente como dueño con su cuenta personal, y después decidir si la cuenta compartida se mantiene solo como respaldo.
 - **Verificación en dos pasos obligatoria:** recomendada, pero activarla saca de la organización a quien no la tenga. Se activa cuando todos los integrantes confirmen que la usan.
 - **Licencia de `RobotBalancinSeguidorDeLinea`:** no tiene. La elige su equipo según el estatuto (MIT o GPL-3.0 para código, CERN-OHL-S v2 para hardware).
 - **Licencias de hardware y documentación:** el estatuto pide CERN-OHL-S v2 para planos y piezas y CC BY-SA 4.0 para la documentación; los repos actuales declaran MIT. Se ajusta cuando se publiquen piezas y planos.
