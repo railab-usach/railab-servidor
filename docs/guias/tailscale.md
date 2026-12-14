@@ -1,4 +1,3 @@
-
 # Conectarte a la red del lab (Tailscale)
 
 ## Qué aprendes
@@ -51,3 +50,6 @@ Elige la opción según tu sistema operativo:
 ### 3. Verificar la conexión en la tailnet
 
 Abre una terminal en tu computador y ejecuta:
+
+```bash
+tailscale status
