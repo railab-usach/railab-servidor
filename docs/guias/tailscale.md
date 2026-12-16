@@ -53,3 +53,5 @@ Abre una terminal en tu computador y ejecuta:
 
 ```bash
 tailscale status
+```
+Verás una lista con los equipos conectados a la red del laboratorio y tu propio equipo marcado como activo.
